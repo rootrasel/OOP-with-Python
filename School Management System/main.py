@@ -1,5 +1,7 @@
 import pymysql
 
+import utils.transport
+import utils.session
 db_name = "school"
 
 connection = pymysql.connect(
